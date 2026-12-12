@@ -2,7 +2,7 @@
 
 CrewDB is a Mac app for running a student film set as the 1st AD: crew,
 schedules, call sheets, locations, budgets and gear, all in one place. Your
-data stays on your Mac. 
+data stays on your Mac.
 
 Designed by Tommy Van Dyke and built with Claude
 
